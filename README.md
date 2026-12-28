@@ -1,277 +1,195 @@
-# XPlayer
+<p align="center"><img src="docs/screenshots/xplayer-logo.png" alt="XPlayer logo" width="84" height="84"></p>
+
+<h1 align="center">XPlayer</h1>
 
 <p align="center">
-  <strong>Modern music player for Windows</strong><br>
-  Local library, YouTube, Discord Rich Presence, Party / Listen Together, reactive visuals and Potato Mode.
+  <strong>Your music. Your space. Your people.</strong><br>
+  A local-first Windows music player with a beautiful desktop interface, powerful audio tools,<br>
+  personal discovery, and shared listening with friends.
 </p>
 
 <p align="center">
-  <a href="https://github.com/SAMURASA/Xplayer/releases/latest"><strong>Download XPlayer</strong></a>
-  ·
-  <a href="https://github.com/SAMURASA/Xplayer/issues">Report an issue</a>
-  ·
+  <a href="https://github.com/SAMURASA/Xplayer/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/SAMURASA/Xplayer?sort=semver&amp;label=Release&amp;style=flat-square&amp;color=829fff"></a>
+  <a href="https://github.com/SAMURASA/Xplayer/releases/latest"><img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-2675CA?style=flat-square&amp;logo=windows&amp;logoColor=white"></a>
+  <img alt="Desktop player" src="https://img.shields.io/badge/Desktop-Electron-47848F?style=flat-square&amp;logo=electron&amp;logoColor=white">
+  <img alt="English and Russian" src="https://img.shields.io/badge/Interface-EN%20%2F%20RU-6C7487?style=flat-square">
+</p>
+
+<p align="center">
+  <a href="https://github.com/SAMURASA/Xplayer/releases/latest"><strong>⬇ Download for Windows</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/SAMURASA/Xplayer/releases">Release notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/SAMURASA/Xplayer/issues">Feedback</a>
+  &nbsp;·&nbsp;
   <a href="README.ru.md">Русский</a>
 </p>
 
----
+<p align="center">
+  <img src="docs/screenshots/classic-live.png" alt="Classic now-playing view with snow" width="100%">
+  <sub>Classic · music in focus, with nothing in the way.</sub>
+</p>
 
-## 🎧 What is XPlayer?
+> Screens and features on this page show the redesigned XPlayer 2.11 series. Older releases may not include every feature; see the release notes for your version.
 
-**XPlayer** is a Windows desktop music player built around a local library, with the features you usually need several separate apps for.
+## A player that feels like yours
 
-It brings together:
+XPlayer brings your local collection, online metadata search, audio effects, visual experiences, listening history and Discord integration together in one app. Choose the minimal **Classic** layout or the elegant **Glass** layout, and tune the interface to your music and hardware.
 
-- local music and video;
-- YouTube search and offline saving;
-- Discord Rich Presence;
-- **Party / Listen Together**;
-- WebRTC P2P-first connections;
-- audio-reactive visuals;
-- bass-reactive glow;
-- Slowed / Nightcore / Reverb;
-- profiles and Profile Studio;
-- Radio;
-- a dedicated **Potato Mode** for low-end systems.
+| Classic | Glass |
+| :--- | :--- |
+| A clean, centered now-playing view with the essentials within reach. | A layered interface, customizable translucency and a compact, interactive music workspace. |
 
-XPlayer is designed for everyday listening, while still giving you a social and visual desktop experience.
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/classic.png" alt="Classic theme"><br><strong>Classic</strong><br><sub>Centered playback and artwork.</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/glass.png" alt="Glass theme"><br><strong>Glass</strong><br><sub>A flexible workspace with translucent panels.</sub></td>
+  </tr>
+</table>
 
-## ✨ Why XPlayer?
+## Explore your collection
 
-### Everything in one place
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/library.png" alt="XPlayer Hub music library"><br><strong>Music Library & Hub</strong><br><sub>Search, favorites, playlists and your queue.</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/album-wall.png" alt="Album Wall artwork collection"><br><strong>Album Wall</strong><br><sub>Explore the collection through its artwork.</sub></td>
+  </tr>
+</table>
 
-No need to keep one app for local music, another browser tab for YouTube and another utility for Discord presence.
+- **Library & playlists** — scan a local music folder, drag and drop tracks, search, like, shuffle, repeat and organize your collection.
+- **Smart Collections & Smart Queue** — build playlists from rules and add intelligent suggestions without replacing your hand-picked queue.
+- **My Wave & Personal Discovery** — personalized recommendations based on your library and listening habits; choose between familiar and fresh tracks and adjust the mood using tempo and measured audio level where available.
+- **Blind Discovery** — listen to a mystery preview from available local or cached audio before revealing the track.
+- **Listening Map & Mood Journey** — explore measured tempo and signal level, select points on the map, and shape a mix around an energy curve. Audio analysis is indicative, not a genre or emotion detector.
+- **YouTube** — search metadata, open links and use the player's available media playback and local cache functions for content you are allowed to use.
 
-### Music + friends
+## Tune the sound
 
-**Party** lets you create a listening room, sync playback and use a shared queue with friends.
+<p align="center">
+  <img src="docs/screenshots/audio-lab.png" alt="XPlayer Audio Lab with stereo field, peak meters and limiter" width="100%">
+  <sub>Audio Lab · shape your listening experience.</sub>
+</p>
 
-### Visuals you can tune to your PC
+| Tool | What it does |
+| :--- | :--- |
+| **Local crossfade & Smart Mix** | Smooth local-track transitions, configurable fade settings, cue points and tempo-aware mixing where compatible. |
+| **Playback effects** | Normal, Slowed, Nightcore and Reverb, with adjustable speed and sound parameters. |
+| **Equalizer & Audio Lab** | Tune frequency response, stereo width, mono, limiter and monitor the audio signal. |
+| **Sound Check** | Optional loudness normalization for supported local and cached media, with analysis-based gain and peak protection. |
+| **Lyrics Studio** | Edit and time your own synchronized lyrics, adjust offsets and import or export LRC. |
+| **Mix Battle** | Explore two independent local-track decks, manual crossfade and mix recipes. |
 
-Use performance profiles for heavier visual effects, or switch to **Potato Mode** when CPU/GPU usage matters more than visuals.
+## See the music
 
-### Make it yours
+<p align="center">
+  <img src="docs/screenshots/beat-playground-live.png" alt="Beat Playground with interactive artwork, a video background and snow" width="100%">
+  <sub>Beat Playground · interactive particles, video background and snow.</sub>
+</p>
+<p align="center">
+  <img src="docs/screenshots/cinema-karaoke-live.png" alt="Cinema+ synchronized karaoke lyrics over video" width="100%">
+  <sub>Cinema+ · immersive fullscreen karaoke over video.</sub>
+</p>
 
-Profile Studio brings together card styles, frames, effects, colors and achievement rewards so the player feels personal instead of generic.
+- **Cinema+** — press <kbd>H</kbd> for a dedicated listening view: cover, available video or synchronized karaoke lyrics. Clip-fill controls help reduce black bars.
+- **Reactive visuals** — tune cover movement and bass glow, visualizer intensity, accent colors and per-track or per-playlist visual presets.
+- **Beat Playground** — interactive cover-centered particles that respond to bass and cursor movement.
+- **Make it personal** — optional snow, background dimming, menu transparency, theme settings and Profile Studio cosmetics.
+- **Mini player** — keep playback controls in a compact, separate window while doing something else.
+- **Potato Mode** — reduce demanding animations, reactive graphics and other expensive visual work when performance matters.
 
----
+## Rediscover your listening history
 
-## 🚀 Features
+| Feature | Explore |
+| :--- | :--- |
+| **Moments & Track Memory** | Bookmark musical moments, repeat a selected A/B segment and attach personal notes to timestamps. |
+| **Music DNA** | Explore monthly changes in taste, known artists, repeated plays, shared tracks and measured audio traits. |
+| **Time Capsule & Recap** | Look back at saved listening periods, rankings and historical mixes. |
+| **Year Stories** | View annual listening highlights in a story-style presentation. |
+| **Music Quest & Profile Studio** | Unlock listening challenges, badges, achievements and cosmetic rewards. |
+| **Session Resume** | Restore the previous supported track, position and queue after reopening the player. |
 
-| Area | Features |
-|---|---|
-| 🎵 Library | Folder scanning, drag & drop, local audio/video, queue, playlists, favorites, shuffle and repeat |
-| ▶ YouTube | Search, Load more, direct links, yt-dlp, offline saving and thumbnail artwork |
-| 👥 Party | Up to 6 active listeners, shared queue, play/pause/seek sync, WebRTC P2P-first and TURN fallback |
-| 💬 Discord | Rich Presence with title, artist, artwork, timeline, Party and Radio |
-| 🎨 Visuals | Audio-reactive modes, bass-focused glow, performance and quality controls |
-| 🥔 Potato Mode | Low-load mode that disables heavy visual/reactive and Party preloading features |
-| 🎛 Effects | Slowed, Normal, Nightcore, Slowed + Reverb, speed, low-frequency controls and Reverb |
-| 👤 Profiles | Profile Studio, card styles, frames, colors, effects, stats and achievement rewards |
-| 📻 Radio | HypeFM / Radio with isolated UI and online controls |
-| 🌍 UI | Russian / English, onboarding, tooltips, Hub scaling and UX improvements |
+Listening insights are calculated from available local records. Older periods may have incomplete detail, and tracks without measurements are not assigned invented BPM or genre values.
 
+## Music with friends
 
----
+### Party / Listen Together
 
-## ▶ YouTube
+Create a room with up to six active listeners, a shared queue and synchronized play, pause and seek. Party attempts direct WebRTC peer-to-peer connections before TURN fallback. It also supports local-media transfer where needed and supported.
 
-XPlayer can work with YouTube directly from the player interface.
+<details>
+<summary><strong>How to configure Party</strong></summary>
 
-Supported:
+1. Create a project in the [Metered Realtime dashboard](https://dashboard.metered.ca/).
+2. Copy its client-side **publishable key** (the `pk_live_...` key).
+3. Open **Settings → Advanced network settings** in XPlayer and paste the key.
+4. Save the setup, then create or join a room. Discord integration is optional.
 
-- built-in YouTube search;
-- **Load more** for additional results;
-- direct video links;
-- real title / metadata lookup;
-- local offline saving;
-- original YouTube thumbnail artwork;
-- artwork reuse for local playback and Discord Rich Presence.
+Metered handles signalling; media transport uses WebRTC. Do not enter or share secret server-side keys, tokens or cookies. Only share media with room participants if you have permission to do so.
 
-Downloads are handled through **yt-dlp**.
+</details>
 
-> Only use media you are allowed to access or use. YouTube availability can vary by region, age restrictions, authentication and other platform limits.
+### Discord Rich Presence
 
----
+With Discord Desktop running, XPlayer can display your track, artist, artwork, playback position, Radio or Party status, and supported join actions. Privacy controls let you choose which information is shown. Display of artwork and buttons also depends on Discord.
 
-## 👥 Party / Listen Together
+### Radio / HypeFM
 
-Party is XPlayer's shared listening mode.
+Switch to a dedicated radio interface without mixing its controls with the normal playback queue or lyrics panel.
 
-### Party includes
+## Download & first start
 
-- up to **6 active slots**;
-- shared queue;
-- play / pause / seek synchronization;
-- WebRTC **P2P-first** networking;
-- TURN only as a fallback;
-- Metered Realtime signalling;
-- local file transfer / preloading paths;
-- playback effect synchronization;
-- Discord join / invite context.
+**Windows x64 · desktop application · English / Russian**
 
-### Setting up Party
+1. Open [**Latest release**](https://github.com/SAMURASA/Xplayer/releases/latest).
+2. In **Assets**, download `XPlayer-Setup-<version>.exe`.
+3. Install and launch the app.
+4. Choose your music folder during first-run setup, or drag local audio files into the app.
+5. Open **Settings** to choose Classic or Glass, tune visuals and audio, and enable optional integrations.
 
-1. Create a **Metered Realtime** project.
-2. Create a publishable key `pk_live_...`.
-3. Open **Settings → Advanced network settings** in XPlayer.
-4. Paste the key and save.
-5. Create or join a Party.
+> **Installer signing:** current builds are distributed without a code-signing certificate. Windows may show an unknown-publisher or SmartScreen warning. Use only the official release page, and verify any checksum provided there before running a file.
 
-XPlayer does not require a secret server-side Metered key.
+Common supported local formats include **MP3 · M4A · AAC · OGG · Opus · WAV · FLAC · WebM · MP4**. Actual file compatibility depends on its codecs and the playback stack.
 
----
+<details>
+<summary><strong>Frequently asked questions</strong></summary>
 
-## 💬 Discord Rich Presence
+**Do I need internet or Discord?**  
+No for normal local playback. Online media, metadata, Radio and Party require connectivity. Discord Desktop is needed only for Rich Presence and applicable social features.
 
-With Discord Desktop running, XPlayer can show:
+**Why are some online results unavailable?**  
+Online access can depend on the source, authentication, region and media availability. The player uses available integrations and cached audio; discovery previews do not promise access to every new search result. Only use media you have permission to access.
 
-- track title;
-- artist;
-- artwork;
-- playback timeline;
-- normal playback state;
-- Party state;
-- Radio / HypeFM;
-- join / invite context.
+**Will XPlayer run on a modest PC?**  
+The interface and visual quality are adjustable. Enable Potato Mode to reduce the visual workload while retaining core playback.
 
-Offline tracks can reuse their saved thumbnail artwork in Discord.
+**Why is an old month or year missing listening time?**  
+Detailed monthly recording was introduced in newer XPlayer versions. Older history might contain starts or recent dates without per-track duration and complete rankings.
 
----
+**Can I build the application from this repository?**  
+This public repository is the release and project information hub. Download the available distribution from Releases; it does not contain the full application source tree.
 
-## 🎨 Visuals
+</details>
 
-XPlayer includes a music-reactive visual system with:
+## Privacy & feedback
 
-- audio-reactive visuals;
-- bass-focused glow around the cover;
-- configurable visual modes and placement;
-- performance profiles;
-- quality controls;
-- visual cache;
-- configurable timeline color.
+XPlayer stores your library index, playlists, listening statistics, profile and preferences on your PC. External integrations require some data to leave the device:
 
-### 🥔 Potato Mode
+- YouTube / yt-dlp for supported online media and metadata requests.
+- Metered Realtime for Party signalling and WebRTC or TURN for peer communication; room peers may receive playback metadata and shared media.
+- Discord Desktop for optional presence and social information.
 
-**Potato Mode** is a dedicated low-load mode for weak PCs and gaming systems.
+Use the relevant privacy settings, and never post credentials or cookie exports in issues.
 
-It limits or disables the heaviest visual, reactive and preloading components while keeping normal playback and core player features working.
+Have an idea or found a bug? [Report a bug](https://github.com/SAMURASA/Xplayer/issues/new?title=Bug%3A%20) · [Request a feature](https://github.com/SAMURASA/Xplayer/issues/new?title=Feature%3A%20). Include your XPlayer version, Windows version, reproduction steps and a screenshot if helpful, without private information.
 
----
-
-## 🎛 Slowed / Nightcore / Reverb
-
-The effects panel includes:
-
-- Slowed;
-- Normal;
-- Nightcore;
-- Slowed + Reverb;
-- playback speed;
-- low-frequency controls;
-- Reverb time;
-- wet/dry mix;
-- live parameter updates.
-
----
-
-## 👤 Profile Studio
-
-Profile Studio combines customization and achievements.
-
-Available features include:
-
-- **Glass / Solid / Neon** card styles;
-- profile frames;
-- card and accent colors;
-- avatar effects;
-- banner effects;
-- statistics;
-- reactions;
-- achievement levels;
-- cosmetic rewards.
-
-Locked cosmetic options remain unavailable until the required achievement is unlocked.
+Distribution and licensing details are provided with the relevant release. The gallery includes both demonstration media and real interface screenshots supplied by the project author. Artwork, video and lyrics belong to their respective rights holders.
 
 ---
 
-## 📻 Radio
-
-Radio is a separate playback scenario, isolated from the normal online features.
-
-While Radio is active, regular online controls and lyrics/text overlays are isolated so they do not cover or interfere with the radio interface.
-
----
-
-## 🖱 Drag & Drop
-
-Drag into XPlayer:
-
-- one track;
-- multiple tracks;
-- or an entire folder.
-
-You do not need to add every song manually.
-
----
-
-## ⚙️ Interface
-
-- dark desktop UI;
-- XPlayer Hub scaling from **100% to 120%**;
-- tooltips for important settings and actions;
-- Russian and English UI;
-- first-run onboarding;
-- saved music-library folder;
-- visible current-track highlighting;
-- playlists, queue, favorites and statistics.
-
----
-
-## 📻 Supported formats
-
-XPlayer works with common local audio and video formats, including:
-
-`MP3` · `M4A` · `AAC` · `OGG` · `Opus` · `WAV` · `FLAC` · `WebM` · `MP4`
-
-Actual support for a specific file depends on the playback stack used by the application.
-
----
-
-## 📦 Download
-
-Open the [**Latest Release**](https://github.com/SAMURASA/Xplayer/releases/latest) and download the Windows installer.
-
-After installation:
-
-1. Launch XPlayer.
-2. Select your music folder during first-run setup.
-3. Configure Discord, YouTube, visuals and other features as needed.
-4. For Party, configure Metered Realtime separately.
-
----
-
-## 🐛 Issues and feedback
-
-[Report a bug](https://github.com/SAMURASA/Xplayer/issues/new?template=bug_report.md)  
-[Request a feature](https://github.com/SAMURASA/Xplayer/issues/new?template=feature_request.md)
-
----
-
-## 🔐 Privacy and external services
-
-XPlayer is primarily a local desktop application for your music library, settings and profile.
-
-External integrations:
-
-- **YouTube / yt-dlp** — online media and metadata;
-- **Metered Realtime** — Party signalling;
-- **WebRTC** — peer-to-peer connections;
-- **Discord Desktop** — Rich Presence.
-
-Do not publish API keys, cookies or other secrets in issues, README files or the repository.
-
----
-
-## 📜 License
-
-Distribution and licensing details for the current build are provided separately with the release documentation.
+<p align="center">
+  <strong>XPlayer</strong><br>
+  <sub>Made for people who live with music.</sub><br><br>
+  <a href="https://github.com/SAMURASA/Xplayer/releases/latest">Get XPlayer</a> ·
+  <a href="https://github.com/SAMURASA/Xplayer/issues">Share feedback</a> ·
+  <a href="README.ru.md">Русский</a>
+</p>
